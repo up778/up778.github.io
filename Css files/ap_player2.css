@@ -1,0 +1,170 @@
+#aplayer {
+  --ap-bg: #121314;
+  --ap-panel: #181a1d;
+  --ap-hover: #25292e;
+  --ap-border: #30343a;
+  --ap-text: #e0e3e8;
+  --ap-muted: #9299a3;
+  --ap-track: #343a42;
+  --ap-loaded: #555e68;
+
+  background: var(--ap-bg) !important;
+  color: var(--ap-text) !important;
+  border: 1px solid var(--ap-border) !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35) !important;
+}
+
+#aplayer .aplayer-body,
+#aplayer .aplayer-info {
+  background: var(--ap-bg) !important;
+  color: var(--ap-text) !important;
+}
+
+#aplayer .aplayer-info {
+  border-bottom: 1px solid var(--ap-border) !important;
+}
+
+#aplayer .aplayer-pic {
+  background-color: var(--ap-panel) !important;
+}
+
+#aplayer .aplayer-pic .aplayer-button svg path {
+  fill: #fff !important;
+}
+
+#aplayer .aplayer-music {
+  color: var(--ap-text) !important;
+}
+
+#aplayer .aplayer-music .aplayer-title {
+  color: #f0f2f5 !important;
+}
+
+#aplayer .aplayer-music .aplayer-author {
+  color: var(--ap-muted) !important;
+}
+
+#aplayer .aplayer-bar {
+  background: var(--ap-track) !important;
+}
+
+#aplayer .aplayer-bar .aplayer-loaded {
+  background: var(--ap-loaded) !important;
+}
+
+#aplayer .aplayer-thumb {
+  border: 2px solid var(--ap-bg) !important;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.6) !important;
+}
+
+#aplayer .aplayer-volume-bar {
+  background: var(--ap-track) !important;
+}
+
+#aplayer .aplayer-volume {
+  border-radius: 2px;
+}
+
+#aplayer .aplayer-time {
+  color: var(--ap-muted) !important;
+}
+
+#aplayer .aplayer-icon {
+  color: #aeb6c1 !important;
+}
+
+#aplayer .aplayer-icon path {
+  fill: currentColor !important;
+}
+
+#aplayer .aplayer-icon:hover {
+  color: #fff !important;
+  opacity: 1 !important;
+}
+
+#aplayer .aplayer-lrc {
+  color: var(--ap-muted) !important;
+  background: transparent !important;
+}
+
+#aplayer .aplayer-lrc p {
+  color: var(--ap-muted) !important;
+  text-shadow: none !important;
+}
+
+#aplayer .aplayer-lrc p.aplayer-lrc-current {
+  color: #f0f2f5 !important;
+}
+
+#aplayer .aplayer-lrc:before {
+  background: linear-gradient(to bottom, var(--ap-bg), transparent) !important;
+}
+
+#aplayer .aplayer-lrc:after {
+  background: linear-gradient(to top, var(--ap-bg), transparent) !important;
+}
+
+#aplayer .aplayer-list {
+  background: var(--ap-bg) !important;
+  border: none !important;
+}
+
+#aplayer .aplayer-list ol {
+  background: var(--ap-bg) !important;
+}
+
+#aplayer .aplayer-list ol li {
+  background: var(--ap-bg) !important;
+  color: var(--ap-text) !important;
+  border-top: 1px solid var(--ap-border) !important;
+}
+
+#aplayer .aplayer-list ol li:hover,
+#aplayer .aplayer-list ol li.aplayer-list-light {
+  background: var(--ap-hover) !important;
+}
+
+#aplayer .aplayer-list ol li .aplayer-list-index {
+  color: var(--ap-muted) !important;
+}
+
+#aplayer .aplayer-list ol li .aplayer-list-title {
+  color: var(--ap-text) !important;
+}
+
+#aplayer .aplayer-list ol li .aplayer-list-author {
+  color: var(--ap-muted) !important;
+}
+
+#aplayer .aplayer-notice {
+  background: #292e35 !important;
+  color: #e0e3e8 !important;
+  border: 1px solid #414750 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4) !important;
+}
+
+#aplayer .aplayer-miniswitcher {
+  background: var(--ap-panel) !important;
+  border-left: 1px solid var(--ap-border) !important;
+}
+
+#aplayer .aplayer-miniswitcher .aplayer-icon {
+  color: #aeb6c1 !important;
+}
+
+#aplayer .aplayer-list::-webkit-scrollbar {
+  width: 7px;
+}
+
+#aplayer .aplayer-list::-webkit-scrollbar-track {
+  background: var(--ap-bg);
+}
+
+#aplayer .aplayer-list::-webkit-scrollbar-thumb {
+  background: #454c55;
+  border-radius: 4px;
+}
+
+#aplayer .aplayer-list::-webkit-scrollbar-thumb:hover {
+  background: #626c78;
+}
